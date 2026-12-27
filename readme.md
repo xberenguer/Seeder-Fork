@@ -1,4 +1,4 @@
-# Seeder Fork
+# Seeder Fork for M5Stack StickS3 and Waveshare 1.75C
 
 **A two-button, offline Bitcoin seed generator for M5Stack StickS3 and Waveshare AMOLED 1.75C.** Enter your own coin flips or dice rolls, write down the resulting 12 or 24 BIP39 words, check the first receiving address, and export to a compatible offline signing device or watch-only wallet.
 
@@ -9,6 +9,8 @@
 Seeder was created by **[BitMaker](https://github.com/BitMaker-hub/Seeder)** from an idea by **Lunaticoin**. This community fork builds on their Seeder v2.2.0, retains the original credits and [MIT license](LICENSE), and adds hardware ports and interface adaptations. It does not generate random entropy for you: the physical coin or die supplies the input.
 
 [Documentation hub](docs/README.md) · [StickS3 manual](README-STICKS3.md) · [Waveshare manual](README-WAVESHARE175C.md) · [Flashing guide](docs/flashing.md) · [Credits](docs/credits.md)
+
+For a code review, start with the [changes from BitMaker’s upstream project](docs/fork-differences.md), then compare the [hardware notes](HARDWARE.md), [test vectors](TESTVECTORS.md) and [security guidance](SECURITY.md).
 
 ## Choose your device
 
